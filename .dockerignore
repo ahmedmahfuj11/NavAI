@@ -1,0 +1,32 @@
+# Git
+.git
+.gitignore
+
+# Docs and local notes
+README.md
+docs
+
+# Node / Next.js frontend
+frontend/navai/node_modules
+frontend/navai/.next
+frontend/navai/out
+frontend/navai/npm-debug.log
+frontend/navai/yarn-debug.log
+frontend/navai/yarn-error.log
+frontend/navai/pnpm-debug.log
+
+# Environment files
+.env
+.env.*
+frontend/navai/.env
+frontend/navai/.env.*
+
+# Docker files are not needed inside the image
+docker
+docker-compose.yml
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
